@@ -1,0 +1,9 @@
+[spl]
+name = "cms_spl"
+description = "Websites assembled from real content features (theme, team, events, news, projects and more) with a public shell and an admin back-office"
+
+[spl.uvl]
+version = "4"
+mirror = "uvlhub.io"
+doi = "10.5281/zenodo.21954373"
+file = "cms_spl.uvl"
