@@ -66,6 +66,8 @@ constraints
 	comments => post
 	contact => mail
 	theme => settings
+	skin_arcade => theme
+	skin_academic => theme
 	cloudflare => settings
 	recaptcha => settings
 	research_projects => media
