@@ -42,6 +42,7 @@ features
 			editions {org 'splent-io', package 'splent_feature_editions'}
 			edition_staff {org 'splent-io', package 'splent_feature_edition_staff'}
 			survey {org 'splent-io', package 'splent_feature_survey'}
+			autodeploy {org 'splent-io', package 'splent_feature_autodeploy'}
 constraints
 	edition_staff => auth
 	edition_staff => editions
@@ -73,3 +74,5 @@ constraints
 	research_projects => media
 	tools => media
 	events => media
+	survey => auth
+	autodeploy => admin
