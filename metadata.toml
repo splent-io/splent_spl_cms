@@ -3,7 +3,7 @@ name = "cms_spl"
 description = "Websites assembled from real content features (theme, team, events, news, projects and more) with a public shell and an admin back-office"
 
 [spl.uvl]
-version = "5"
+version = "6"
 mirror = "uvlhub.io"
-doi = "10.5281/zenodo.23301028"
+doi = "10.5281/zenodo.25727215"
 file = "cms_spl.uvl"
