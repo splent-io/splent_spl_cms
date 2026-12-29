@@ -1,6 +1,7 @@
 [spl]
 name = "cms_spl"
 description = "Websites assembled from real content features (theme, team, events, news, projects and more) with a public shell and an admin back-office"
+owner = "drorganvidez"
 
 [spl.uvl]
 version = "6"
