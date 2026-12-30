@@ -1,10 +1,11 @@
-# splent-generated sha256 2ad537ce5cdb9396c47578e4a49be4714a68010e674d78e1735291c2ff35a985
+# splent-generated sha256 38e08dfda6577e1021e677d1255b65875f683e928aecf2fb4aa8a7698b741ee3
 # Written by splent spl:ci, which writes it again while nobody edits it.
 #
 # - A change in the model runs the tests of a sample of the line.
-# - Every hour it looks for newer versions of the features, the framework and
-#   the CLI. New ones are tested together and the ones that pass are published
-#   in the next release, with its tag. The others are in an issue.
+# - On its schedule, or by hand, it looks for newer versions of the features,
+#   the framework and the CLI. New ones are tested together and the ones that
+#   pass are published in the next release, with its tag. The others are in an
+#   issue.
 # - A major, or any release while the branch is protected, waits in a pull
 #   request. Merging it tags the release.
 # - The products that follow the line get it from their own workflow.
@@ -17,7 +18,7 @@ on:
   pull_request:
     paths: ["**.uvl"]
   schedule:
-    - cron: "37 * * * *"
+    - cron: "37 5 * * 1"
   # By hand it tests again what did not pass.
   workflow_dispatch:
 
