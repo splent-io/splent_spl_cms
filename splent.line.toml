@@ -2,8 +2,8 @@
 
 [line]
 name = "cms_spl"
-version = "1.0.0"
-date = "2026-12-29"
+version = "1.1.0"
+date = "2026-12-30"
 repository = "splent-io/splent_spl_cms"
 
 [model]
@@ -14,8 +14,8 @@ file = "cms_spl.uvl"
 
 [runtime]
 gunicorn = ">=23,<24"
-splent_framework = "1.46.0"
-splent_cli = "1.85.0"
+splent_framework = "1.47.0"
+splent_cli = "1.95.0"
 
 [features.edition_staff]
 package = "splent_io/splent_feature_edition_staff"
@@ -29,7 +29,7 @@ needs = [
 
 [features.editions]
 package = "splent_io/splent_feature_editions"
-version = "v0.6.0"
+version = "v0.6.1"
 needs = [
     "events",
     "media",
@@ -38,7 +38,7 @@ needs = [
 
 [features.events]
 package = "splent_io/splent_feature_events"
-version = "v0.8.1"
+version = "v0.8.2"
 needs = [
     "media",
 ]
@@ -50,7 +50,7 @@ always = true
 
 [features.recaptcha]
 package = "splent_io/splent_feature_recaptcha"
-version = "v0.7.1"
+version = "v0.7.2"
 needs = [
     "captcha",
 ]
@@ -103,14 +103,14 @@ version = "v1.7.1"
 
 [features.partners]
 package = "splent_io/splent_feature_partners"
-version = "v0.10.0"
+version = "v0.10.1"
 needs = [
     "media",
 ]
 
 [features.legal]
 package = "splent_io/splent_feature_legal"
-version = "v0.5.1"
+version = "v0.5.3"
 
 [features.tools]
 package = "splent_io/splent_feature_tools"
@@ -133,7 +133,7 @@ needs = [
 
 [features.about]
 package = "splent_io/splent_feature_about"
-version = "v0.6.1"
+version = "v0.6.2"
 needs = [
     "media",
 ]
@@ -155,7 +155,7 @@ version = "v0.3.0"
 
 [features.post]
 package = "splent_io/splent_feature_post"
-version = "v0.11.2"
+version = "v0.11.3"
 needs = [
     "media",
 ]
@@ -174,7 +174,7 @@ needs = [
 
 [features.team]
 package = "splent_io/splent_feature_team"
-version = "v0.13.1"
+version = "v0.13.2"
 needs = [
     "media",
 ]
@@ -189,7 +189,7 @@ version = "v0.3.0"
 
 [features.cloudflare]
 package = "splent_io/splent_feature_cloudflare"
-version = "v0.5.0"
+version = "v0.5.1"
 needs = [
     "captcha",
 ]
@@ -209,7 +209,7 @@ always = true
 
 [features.theme]
 package = "splent_io/splent_feature_theme"
-version = "v0.19.0"
+version = "v0.20.0"
 always = true
 
 [features.auth]
