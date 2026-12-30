@@ -1,0 +1,54 @@
+# Written by splent spl:release --publish. What it tested last, and what stays out.
+
+date = "2026-12-30"
+
+[tried.model]
+mirror = "uvlhub.io"
+doi = "10.5281/zenodo.25727215"
+version = "6"
+file = "cms_spl.uvl"
+
+[tried.runtime]
+gunicorn = ">=23,<24"
+splent_framework = "1.48.0"
+splent_cli = "1.97.0"
+
+[tried.features]
+edition_staff = "v0.3.3"
+editions = "v0.6.2"
+events = "v0.8.3"
+public = "v1.13.1"
+recaptcha = "v0.7.3"
+session_filesystem = "v1.3.2"
+signup = "v0.8.0"
+skin_arcade = "v0.4.0"
+survey = "v0.5.1"
+session_redis = "v1.3.1"
+nginx = "v1.8.0"
+wordpress_import = "v0.2.2"
+slider = "v0.5.2"
+redis = "v1.7.2"
+partners = "v0.10.2"
+legal = "v0.5.4"
+tools = "v0.7.2"
+projects = "v0.6.2"
+research_projects = "v0.5.2"
+about = "v0.6.3"
+skin_academic = "v0.4.0"
+contact = "v0.5.3"
+map = "v0.3.1"
+post = "v0.11.4"
+media = "v0.18.0"
+comments = "v0.5.2"
+team = "v0.13.3"
+mail = "v1.10.2"
+captcha = "v0.3.0"
+cloudflare = "v0.5.2"
+careers = "v0.4.2"
+autodeploy = "v0.6.1"
+settings = "v0.9.1"
+theme = "v0.20.1"
+auth = "v1.31.0"
+admin = "v1.11.2"
+
+[held]
